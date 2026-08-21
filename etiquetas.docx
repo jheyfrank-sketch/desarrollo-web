@@ -1,0 +1,37 @@
+jheyfrank campo		
+1	<html>	Define el documento HTML.
+2	<head>	Contiene información de configuración y metadatos.
+3	<title>	Define el título de la página.
+4	<meta>	Define metadatos, como codificación o viewport.
+5	<body>	Contiene todo el contenido visible.
+6	<h1>	Encabezado principal.
+7	<h2>	Encabezado de segundo nivel.
+8	<h3>	Encabezado de tercer nivel.
+9	<p>	Define un párrafo.
+10	<a>	Crea enlaces.
+11	<img>	Inserta imágenes.
+12	<div>	Contenedor genérico de contenido.
+13	<span>	Contenedor genérico en línea.
+14	<ul>	Crea una lista sin orden.
+15	<ol>	Crea una lista ordenada.
+16	<li>	Define un elemento de lista.
+17	<br>	Inserta un salto de línea.
+18	<hr>	Inserta una separación horizontal.
+19	<strong>	Indica texto con gran importancia, normalmente en negrita.
+20	<em>	Da énfasis al texto, normalmente en cursiva.
+21	<form>	Crea un formulario.
+22	<input>	Crea campos de entrada.
+23	<label>	Define la etiqueta de un campo de formulario.
+24	<button>	Crea un botón.
+25	<textarea>	Crea un campo para texto de varias líneas.
+26	<select>	Crea una lista desplegable.
+27	<option>	Define una opción dentro de <select>.
+28	<table>	Crea una tabla.
+29	<header>	Define la cabecera de una sección o página.
+30	<footer>	Define el pie de una sección o página.
+
+
+
+
+
+	
