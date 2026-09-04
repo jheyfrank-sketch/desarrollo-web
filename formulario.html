@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<body>
+   
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unidad II · Formularios avanzados</title>
+    
+    <link rel="stylesheet" href="login.css" />
+</head>
+  <body>
+    
+    <form id="loginForm" novalidate>
+      <h2>Iniciar Sesión</h2>
+      
+      <div class="form-group">
+        <label for="loginEmail">Correo Electrónico</label>
+        <input
+          type="email"
+          id="loginEmail"
+          name="email"
+          required
+          placeholder="usuario@dominio.com"
+        />
+        <span class="error-message" id="emailError"></span>
+
+      </div>
+      
+      <div class="form-group">
+        <label for="loginPass">Contraseña</label>
+        <input
+          type="password"
+          id="loginPass"
+          name="password"
+          required
+          minlength="6"
+        />
+        <span class="error-message" id="passError"></span>
+      </div>
+      <button type="submit" class="btn-primary">Ingresar</button>
+    </form>
+    <!-- Vista dinámica de confirmación (Oculta por defecto) -->
+    <div id="loginWelcome" class="welcome-card" style="display: none">
+      <h3>¡Bienvenido de nuevo, <span id="userEmailDisplay"></span>!</h3>
+      <p>Has iniciado sesión con éxito en la plataforma.</p>
+    </div>
+  </body>
+
+ <script src="login.js"></script>
+
+</html>
+            
+
+</body>
+</html>
